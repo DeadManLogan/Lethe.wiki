@@ -1,2 +1,1 @@
-1) Home.md
-2) Overview.md
+* [Home](https://github.com/DeadManLogan/Lethe/wiki/Home)
