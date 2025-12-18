@@ -14,3 +14,5 @@
      * [Dataset Configuration](https://github.com/DeadManLogan/Lethe/wiki/Dataset-Config)
      * [Privacy Rules](https://github.com/DeadManLogan/Lethe/wiki/Privacy-Rules)
      * [Execution Configuration](https://github.com/DeadManLogan/Lethe/wiki/Execution-Config)
+* [Pipeline Steps](https://github.com/DeadManLogan/Lethe/wiki/Pipeline-Steps)
+* [Docker](https://github.com/DeadManLogan/Lethe/wiki/Docker)
