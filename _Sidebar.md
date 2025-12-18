@@ -3,5 +3,5 @@
 * [Architecture](https://github.com/DeadManLogan/Lethe/wiki/Architecture)
      * [Overview](https://github.com/DeadManLogan/Lethe/wiki/Architecture%3A-Overview)
      * [Data Flow](https://github.com/DeadManLogan/Lethe/wiki/Data-Flow)
-     * [Components](https://github.com/DeadManLogan/Lethe/wiki/Architecture: Components)
+     * [Components](https://github.com/DeadManLogan/Lethe/wiki/Architecture:%3A-Components)
      * [Design Decisions](https://github.com/DeadManLogan/Lethe/wiki/Architecture%3A-Design-Decisions)
