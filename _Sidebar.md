@@ -5,3 +5,8 @@
      * [Data Flow](https://github.com/DeadManLogan/Lethe/wiki/Data-Flow)
      * [Components](https://github.com/DeadManLogan/Lethe/wiki/Components)
      * [Design Decisions](https://github.com/DeadManLogan/Lethe/wiki/Design-Decisions)
+* [Data](https://github.com/DeadManLogan/Lethe/wiki/Data)
+     * [Raw Data](https://github.com/DeadManLogan/Lethe/wiki/Raw-Data)
+     * [Clean Data](https://github.com/DeadManLogan/Lethe/wiki/Clean-Data)
+     * [Safe Data](https://github.com/DeadManLogan/Lethe/wiki/Safe-Data)
+     * [Privacy Classification](https://github.com/DeadManLogan/Lethe/wiki/Privacy-Classification)
