@@ -1,1 +1,7 @@
 * [Home](https://github.com/DeadManLogan/Lethe/wiki/Home)
+* [Getting Started](https://github.com/DeadManLogan/Lethe/wiki/Getting-Started)
+* [Architecture](https://github.com/DeadManLogan/Lethe/wiki/Architecture)
+     * [Overview](https://github.com/DeadManLogan/Lethe/wiki/Architecture%3A-Overview)
+     * [Data Flow](https://github.com/DeadManLogan/Lethe/wiki/Architecture%3A-Data-Flow)
+     * [Components](https://github.com/DeadManLogan/Lethe/wiki/Architecture%3A-Components)
+     * [Design Decisions](https://github.com/DeadManLogan/Lethe/wiki/Architecture%3A-Design-Decisions)
