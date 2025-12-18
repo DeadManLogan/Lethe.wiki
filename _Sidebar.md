@@ -10,3 +10,7 @@
      * [Clean Data](https://github.com/DeadManLogan/Lethe/wiki/Clean-Data)
      * [Safe Data](https://github.com/DeadManLogan/Lethe/wiki/Safe-Data)
      * [Privacy Classification](https://github.com/DeadManLogan/Lethe/wiki/Privacy-Classification)
+* [Configuration](https://github.com/DeadManLogan/Lethe/wiki/Configuration)
+     * [Dataset Configuration](https://github.com/DeadManLogan/Lethe/wiki/Dataset-Config)
+     * [Privacy Rules](https://github.com/DeadManLogan/Lethe/wiki/Privacy-Rules)
+     * [Execution Configuration](https://github.com/DeadManLogan/Lethe/wiki/Execution-Config)
