@@ -7,9 +7,9 @@ The goal is to ensure that all data exposed in the safe layer are protected agai
 | Level | Category | Definition | Example Fields | Default Action |
 | ----- | ----- | ----- | ----- | ----- |
 | CRITICAL | Direct PII | Uniquely identifies individuals | Account IDs, IP addresses | Pseudonymize or Suppress |
-| HIGH | Quasi-identifiers |
-| MEDIUM | Sensitive attributes | 
-| LOW | Non-sensitive |
+| HIGH | Quasi-identifiers | Can identify individuals when combined | Location + Timestamp | Generalize |
+| MEDIUM | Sensitive attributes | Reveal behavior but don't identify | Transaction amounts | Keep or Add Noise |
+| LOW | Non-sensitive | Cannot identify or reveal sensitive info | Categories, types | Keep As-Is |
 
 ## Transformation Strategies
 1. **Suppress**
@@ -23,6 +23,18 @@ The goal is to ensure that all data exposed in the safe layer are protected agai
     - **Method:** HMAC-SHA256 with secret key
     - **Key Property:** Maintains referential integrity (same input → same output)
     - **Use Case:** Account IDs, device identifiers
+
+3. **Generalize**
+    - **Purpose:** Reduce precision while preserving patterns
+    - **Method:** Group into broader categories or ranges
+    - **Key Property:** Maintains distributional characteristics
+    - **Use Case:** Geographic locations, timestamps
+
+4. **Keep As-Is**
+    - **Purpose:** No transformation needed
+    - **Method:** Pass through unchanged
+    - **Key Property:** Maximum utility, minimal privacy risk
+    - **Use Case:** Labels, categories, derived metrics
 
 ## Mapping Field-Transformations
 | Field | Sensitivity | Transform | Method | Rationale |
@@ -60,13 +72,23 @@ Accounts (`sender_account`, `receiver_account`)
 - **Mitigation:** Consistent pseudonymization preserves transaction network analysis while preventing individual identification
 - **Trade-off:** Cannot reverse-engineer real account numbers
 
+Device Hash (`device_hash`)
+- **Risk:** Device fingerprinting can track individuals across transactions
+- **Attack:** Cross-device tracking, browser fingerprinting correlation
+- **Mitigation:** Pseudonymization maintains device reuse patterns without exposing real hashes
+- **Trade-off:** Cannot identify actual device models/browsers
 
-# TODO
+### Quasi-Identifiers
+Location (`location`)
+- **Risk:** City-level data + timestamp + amount = potential re-identification
+- **Attack:** "Only 3 people in Tokyo spent $343.78 at 9:22am on Aug 22"
+- **Mitigation:** Generalize to region (Tokyo → Asia-Pacific)
+- **Trade-off:** Cannot analyze city-specific fraud hotspots, but regional patterns preserved
 
-Contents:
+Timestamp (`timestamp`)
+- **Risk:** Exact timing combined with location and amount increases re-identification risk
+- **Attack:** Match to publicly known events, social media check-ins
+- **Mitigation:** Truncate to day (removes hours/minutes/seconds)
+- **Trade-off:** Cannot analyze sub-daily patterns
 
-- Field sensitivity levels
-
-- Mapping to transformations
-
-- Risk reasoning
+ℹ️ You can adapt the generalization detail based on your analytic scope and the size of your dataset.
