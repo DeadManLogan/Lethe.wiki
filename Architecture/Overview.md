@@ -1,11 +1,8 @@
-# TODO
+# Overview
 
-Contents:
-
-- High-level diagram
+## High Level Diagram
+![alt text](../lethe_high_level_diagram.png)
 
 - Core principles
 
 - Layered model (raw → clean → safe)
-
-- Why DuckDB
