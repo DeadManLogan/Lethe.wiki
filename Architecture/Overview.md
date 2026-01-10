@@ -23,4 +23,8 @@ This avoids accidental leakage caused by inconsistent schemas or malformed value
 **SQL** handles bulk data transformations.
 **DuckDB** acts as the execution and storage layer.
 
-- Layered model (raw → clean → safe)
+## Medallion Architecture
+Lethe uses the Medallion Architecture, a three stage data model, widely adopted by modern data engineering pracices.
+- Bronze: we load the raw data in a table as-is.
+- Silver: we standardise columns, enforce schema and data types and apply quality rules. Also, bulk data transformation happen with SQL.
+- Gold: we apply the privacy transformations. The result data of this stage are ready for consumption. 
